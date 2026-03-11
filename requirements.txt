@@ -1,0 +1,6 @@
+# VulnScan dependencies
+# All core modules use Python standard library only
+# No external dependencies required for basic scanning
+
+# Optional: for future NVD API integration
+# requests>=2.28.0
